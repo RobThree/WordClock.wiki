@@ -22,4 +22,8 @@ TODO
 
 # Wire harness
 
+TODO
+
 # Putting everything together
+
+TODO
